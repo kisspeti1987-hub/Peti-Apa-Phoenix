@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<iq:manifest xmlns:iq="http://www.garmin.com/xml/connectiq" version="3">
+    <iq:application id="7f2e8a61-9c4b-4a2d-8d5f-3b7c1a9e6d20"
+        type="watchface"
+        name="@Strings.AppName"
+        entry="PetiPhoenixApp"
+        minSdkVersion="4.2.0"
+        launcherIcon="@Drawables.LauncherIcon"
+        product="fenix8">
+        <iq:products>
+            <iq:product id="fenix8"/>
+        </iq:products>
+        <iq:permissions/>
+        <iq:languages>
+            <iq:language>eng</iq:language>
+        </iq:languages>
+    </iq:application>
+</iq:manifest>
